@@ -486,6 +486,6 @@ API/bin*
 Persistence/bin*
 
 
-API/activityplan.db-shm
-API/activityplan.db-wal
-.vscode/launch.json
+# API/activityplan.db-shm
+# API/activityplan.db-wal
+# .vscode/launch.json
